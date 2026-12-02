@@ -30,7 +30,7 @@ class DevOnlyGuardTest {
     @ValueSource(strings = {
             "https://runlist-api-123456789012.us-central1.run.app/api/v1",
             "https://runlist-ui-123456789012.us-central1.run.app/api/v1",
-            "http://10.128.0.10:8080/api/v1",
+            "http://10.0.0.5:8080/api/v1",
             "http://localhost.evil.example/api/v1",
             "http://user:pw@localhost:8081/api/v1",
             "ftp://localhost/api/v1",
